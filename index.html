@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sewmi Mahagedara — AI &amp; Test Automation Engineer</title>
+<meta name="description" content="Sewmi Mahagedara — Melbourne-based Software Test Automation &amp; QA Engineer. 7+ years across healthcare RCM, banking, telecom, education and retail platforms. Available for freelance projects.">
+<meta property="og:title" content="Sewmi Mahagedara — Software Test Automation &amp; QA Engineer">
+<meta property="og:description" content="Melbourne-based Software Test Automation &amp; QA Engineer. Available for freelance projects.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%}
+.wrap{max-width:1100px;margin:0 auto;padding:0 28px}
+
+:root{--bg:#0A0715;--panel:rgba(255,255,255,.055);--line:rgba(255,255,255,.11);
+  --text:#F3EFFF;--muted:#A79BC8;--ac:#A78BFA;--ac2:#F472B6;--ac3:#38BDF8}
+body{background:var(--bg);color:var(--text);font-family:Outfit,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:-20%;z-index:0;pointer-events:none;filter:blur(90px);opacity:.55;
+  background:
+    radial-gradient(38% 34% at 18% 12%,rgba(167,139,250,.85),transparent 62%),
+    radial-gradient(34% 30% at 82% 20%,rgba(244,114,182,.7),transparent 62%),
+    radial-gradient(40% 34% at 62% 74%,rgba(56,189,248,.55),transparent 62%),
+    radial-gradient(32% 28% at 22% 82%,rgba(167,139,250,.45),transparent 62%)}
+@media(max-width:700px){body::before{opacity:.72;filter:blur(70px)}}
+nav,.hero,.sec,footer{position:relative;z-index:2}
+
+nav{position:sticky;top:0;z-index:60;background:rgba(10,7,21,.62);backdrop-filter:blur(20px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:24px;height:66px}
+.logo{font-weight:800;font-size:1.16rem;letter-spacing:-.03em;text-decoration:none;color:var(--text)}
+.logo span{color:var(--ac2)}
+.navlinks{display:flex;gap:26px;list-style:none;margin-left:auto}
+.navlinks a{text-decoration:none;font-size:.86rem;font-weight:600;color:var(--muted);transition:color .2s}
+.navlinks a:hover{color:#fff}
+.navcv{text-decoration:none;font-size:.8rem;font-weight:700;padding:8px 16px;border:1px solid var(--line);
+  border-radius:100px;background:var(--panel);backdrop-filter:blur(14px);color:var(--text);transition:all .2s}
+.navcv:hover{background:rgba(255,255,255,.14)}
+@media(max-width:900px){.navlinks{display:none}.navcv{margin-left:auto}}
+
+.hero{padding:104px 0 88px;text-align:center}
+.chip{display:inline-flex;align-items:center;gap:9px;font-size:.79rem;font-weight:600;letter-spacing:.05em;
+  color:var(--text);border:1px solid var(--line);background:var(--panel);backdrop-filter:blur(14px);
+  padding:8px 17px;border-radius:100px;margin-bottom:28px}
+.pulse{width:7px;height:7px;border-radius:50%;background:#4ADE80;box-shadow:0 0 11px #4ADE80}
+.hero h1{font-size:clamp(2.5rem,7.4vw,5rem);line-height:1.02;letter-spacing:-.042em;font-weight:800;color:#fff}
+.tagline{margin-top:14px;font-size:clamp(1.3rem,3.4vw,2.15rem);font-weight:700;letter-spacing:-.028em;
+  line-height:1.2;color:var(--text)}
+.tagline em{font-style:normal;background:linear-gradient(100deg,var(--ac),var(--ac2) 55%,var(--ac3));
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{margin:22px auto 0;font-size:1.1rem;max-width:660px;color:var(--muted)}
+.cta{display:flex;gap:13px;margin-top:36px;flex-wrap:wrap;justify-content:center}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 26px;font-weight:700;font-size:.92rem;
+  text-decoration:none;cursor:pointer;border-radius:100px;transition:all .2s}
+.btn-p{background:#fff;color:#0A0715}
+.btn-p:hover{transform:translateY(-2px);box-shadow:0 16px 42px rgba(255,255,255,.22)}
+.btn-s{border:1px solid var(--line);background:var(--panel);backdrop-filter:blur(14px);color:var(--text)}
+.btn-s:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:14px;margin-top:56px}
+.metric{border:1px solid var(--line);border-radius:20px;background:var(--panel);backdrop-filter:blur(18px);padding:22px 18px}
+.metric b{display:block;font-size:1.8rem;font-weight:800;letter-spacing:-.03em;
+  background:linear-gradient(100deg,var(--ac),var(--ac2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.metric span{font-size:.78rem;color:var(--muted);font-weight:600}
+
+.sec{padding:78px 0}
+.label{display:flex;align-items:center;gap:10px;font-size:.76rem;font-weight:700;letter-spacing:.16em;
+  text-transform:uppercase;margin-bottom:12px;color:var(--ac)}
+.label i{font-style:normal;color:var(--ac2)}
+h2{font-size:clamp(1.85rem,4.6vw,2.7rem);letter-spacing:-.032em;font-weight:800;margin-bottom:34px;line-height:1.1;color:#fff}
+.prose p{margin-bottom:16px;font-size:1.03rem;color:var(--muted)}
+
+.about-grid{display:grid;grid-template-columns:1.4fr .85fr;gap:50px;align-items:start}
+@media(max-width:840px){.about-grid{grid-template-columns:1fr;gap:30px}}
+.facts,.skillcard,.proj,form,.timeline,.posts{border:1px solid var(--line);border-radius:22px;
+  background:var(--panel);backdrop-filter:blur(18px)}
+.facts{padding:10px 26px}
+.fact{display:flex;justify-content:space-between;gap:16px;padding:13px 0;font-size:.92rem;border-bottom:1px solid var(--line)}
+.fact:last-child{border:0}
+.fact b{font-weight:500;color:var(--muted)}
+.fact span{font-weight:600;text-align:right}
+
+.timeline{padding:6px 30px}
+.job{display:grid;grid-template-columns:225px 1fr;gap:28px;padding:26px 0;border-bottom:1px solid var(--line)}
+.job:last-child{border:0}
+@media(max-width:800px){.job{grid-template-columns:1fr;gap:10px}}
+.when{font-size:.82rem;font-weight:700;letter-spacing:.04em;color:var(--ac2)}
+.co{font-size:.87rem;color:var(--muted);margin-top:5px;line-height:1.5}
+.jbody h3{font-size:1.24rem;font-weight:700;margin-bottom:6px;letter-spacing:-.02em;color:#fff}
+.stack{font-size:.79rem;color:var(--ac);margin-bottom:12px;line-height:1.6}
+.jbody ul{padding-left:19px;font-size:.96rem;color:var(--muted)}
+.jbody li{margin-bottom:6px}
+
+.skillgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.skillcard{padding:26px}
+.skillcard h3{font-size:.76rem;text-transform:uppercase;letter-spacing:.14em;margin-bottom:16px;font-weight:700;color:var(--ac)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{font-size:.82rem;font-weight:600;padding:6px 13px;border:1px solid var(--line);border-radius:100px;
+  background:rgba(255,255,255,.07);color:var(--text)}
+
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+.proj{padding:28px;display:flex;flex-direction:column;transition:all .22s}
+.proj:hover{transform:translateY(-6px);background:rgba(255,255,255,.1);box-shadow:0 22px 50px rgba(0,0,0,.36)}
+.pn{font-size:.76rem;font-weight:800;letter-spacing:.16em;color:var(--ac2)}
+.proj h3{font-size:1.26rem;font-weight:700;margin:11px 0 11px;letter-spacing:-.02em;color:#fff}
+.proj p{font-size:.95rem;color:var(--muted);flex:1}
+.proj .tags{margin-top:20px}
+
+.posts{padding:8px 30px}
+.post{display:grid;grid-template-columns:120px 1fr auto;gap:24px;align-items:center;padding:22px 0;
+  text-decoration:none;color:inherit;border-bottom:1px solid var(--line);transition:all .2s}
+.post:last-child{border:0}
+@media(max-width:700px){.post{grid-template-columns:1fr;gap:6px}.arw{display:none}}
+.post .date{font-size:.8rem;font-weight:700;letter-spacing:.06em;color:var(--muted)}
+.ptext h3{font-size:1.12rem;font-weight:700;margin-bottom:4px;color:#fff;transition:color .2s}
+.post:hover .ptext h3{color:var(--ac)}
+.ptext p{font-size:.93rem;color:var(--muted)}
+.arw{font-size:1.25rem;color:var(--ac);transition:transform .2s}
+.post:hover .arw{transform:translateX(7px)}
+
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:start}
+@media(max-width:840px){.contact-grid{grid-template-columns:1fr;gap:30px}}
+.direct{margin-top:24px}
+.direct a{display:flex;justify-content:space-between;text-decoration:none;color:inherit;font-weight:700;
+  font-size:1rem;padding:13px 0;border-bottom:1px solid var(--line);transition:all .2s}
+.direct a:hover{color:var(--ac)}
+form{padding:30px;display:grid;gap:16px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:600px){.frow{grid-template-columns:1fr}}
+label{display:block;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;
+  margin-bottom:7px;color:var(--muted)}
+input,textarea{width:100%;padding:12px 14px;font-family:inherit;font-size:.95rem;
+  background:rgba(0,0,0,.25);border:1px solid var(--line);border-radius:14px;color:var(--text)}
+input:focus,textarea:focus{outline:none;border-color:var(--ac)}
+textarea{min-height:128px;resize:vertical}
+form button{width:100%;border:0;padding:15px;font-family:inherit;font-weight:700;font-size:.95rem;cursor:pointer;
+  background:linear-gradient(100deg,var(--ac),var(--ac2));color:#fff;border-radius:100px;transition:all .2s}
+form button:hover{box-shadow:0 16px 42px rgba(167,139,250,.36)}
+form button:disabled{opacity:.6;cursor:not-allowed;box-shadow:none}
+.note{font-size:.8rem;color:var(--muted);text-align:center}
+.formmsg{font-size:.9rem;text-align:center;padding:12px;border-radius:14px;display:none}
+.formmsg.ok{display:block;background:rgba(74,222,128,.12);border:1px solid rgba(74,222,128,.35);color:#8FF0B4}
+.formmsg.err{display:block;background:rgba(244,114,182,.12);border:1px solid rgba(244,114,182,.35);color:#F9A8D4}
+
+footer{padding:32px 0;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.83rem;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="#">sewmi<span>.</span></a>
+  <ul class="navlinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#writing">Writing</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="navcv" href="SewmiMahagedaraCV.pdf" download="SewmiMahagedaraCV.pdf">CV</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div class="chip"><span class="pulse"></span> Software Test Automation &amp; QA Engineer · Available for freelance projects</div>
+  <h1>Sewmi Mahagedara</h1>
+  <p class="tagline">I make software <em>prove it works</em>.</p>
+  <p class="sub">Melbourne-based engineer with 7+ years in test automation, RPA and QA — now building AI into the testing itself. I've shipped quality for healthcare billing, banking, telecom, education and retail platforms across the US, Indonesia, Sri Lanka and Australia.</p>
+  <div class="cta">
+    <a class="btn btn-p" href="SewmiMahagedaraCV.pdf" download="SewmiMahagedaraCV.pdf">Download CV</a>
+    <a class="btn btn-s" href="#contact">Get in touch</a>
+  </div>
+  <div class="metrics">
+    <div class="metric"><b>7+</b><span>Years experience</span></div>
+    <div class="metric"><b>15+</b><span>Products shipped</span></div>
+    <div class="metric"><b>5</b><span>Years leading teams</span></div>
+    <div class="metric"><b>ISTQB</b><span>FL &amp; FL-MAT</span></div>
+  </div>
+</div></header>
+
+<section class="sec" id="about"><div class="wrap">
+  <div class="label"><i>01</i> About</div>
+  <h2>A bit about me</h2>
+  <div class="about-grid">
+    <div class="prose">
+      <p>I've spent seven years making sure software does what it promises — building automation frameworks, leading QA teams, and developing RPA tooling for systems where a defect costs real money. Most of that was in US healthcare revenue-cycle products, where billing accuracy, HIPAA compliance and payment security leave no room for guesswork.</p>
+      <p>Lately my work has shifted toward AI engineering. I use generative AI and agent workflows to accelerate test creation, maintenance, regression coverage and defect triage — and I care as much about the guardrails as the speed. AI-generated tests are worthless without correctness and traceability, so that's where I focus.</p>
+      <p>Along the way I've led cross-functional teams for five years, coached engineers into automation, and delivered technical training. I'm currently completing a research masters in data science while working full-time.</p>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>Location</b><span>Melbourne, VIC</span></div>
+      <div class="fact"><b>Focus</b><span>AI &amp; Test Automation</span></div>
+      <div class="fact"><b>Experience</b><span>7+ years</span></div>
+      <div class="fact"><b>Education</b><span>MSc ×3 · BSc (Hons)</span></div>
+      <div class="fact"><b>Certified</b><span>ISTQB FL-MAT</span></div>
+      <div class="fact"><b>Work rights</b><span>Full working rights</span></div>
+      <div class="fact"><b>Status</b><span>Working full-time ·<br>open to freelance</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="experience"><div class="wrap">
+  <div class="label"><i>02</i> Experience</div>
+  <h2>Where I've worked</h2>
+  <div class="timeline">
+
+    <div class="job">
+      <div class="jmeta"><div class="when">Apr 2026 — Present</div><div class="co">Confidential<br>Melbourne, VIC</div></div>
+      <div class="jbody">
+        <h3>QA &amp; Test Automation Engineer</h3>
+        <div class="stack">C# · Playwright · Azure DevOps · Datadog · MySQL Server Management Studio · Claude agents · Visual Studio Code</div>
+        <ul>
+          <li>Build and maintain end-to-end Playwright automation in C# across finance and web products.</li>
+          <li>Integrate AI agents into test creation, maintenance and defect triage to shorten time-to-feedback.</li>
+          <li>Track release health through Datadog dashboards and Azure DevOps pipelines.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="jmeta"><div class="when">Aug 2025 — Nov 2025</div><div class="co">A One Australia Education Group<br>Melbourne, VIC</div></div>
+      <div class="jbody">
+        <h3>Software Engineer</h3>
+        <div class="stack">React Native · JavaScript · REST APIs · Rest Assured · Postman · Claude AI · Figma · GitHub · Visual Studio Code</div>
+        <ul>
+          <li>Contributed to the design, build and deployment of MockMaster AI, a cross-platform mobile app for CELPIP, OET, GRE, GMAT, ACT and SAT preparation.</li>
+          <li>Implemented React Native UI components and navigation flows, and integrated backend data over REST APIs.</li>
+          <li>Built Scorecard and Test Report modules with reusable components — TimerBadge, ProgressBar and dynamic scorecards.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="jmeta"><div class="when">Feb 2024 — Dec 2024</div><div class="co">STEM Birds<br>Melbourne, VIC</div></div>
+      <div class="jbody">
+        <h3>Robotics &amp; Coding Instructor</h3>
+        <ul>
+          <li>Taught robotics and programming fundamentals to school-age students.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="jmeta"><div class="when">Dec 2019 — Dec 2023</div><div class="co">SYNERGEN Health<br>Sri Lanka</div></div>
+      <div class="jbody">
+        <h3>Associate Tech Lead — Test Automation &amp; RPA</h3>
+        <div class="stack">Selenium · Java · Playwright · Cypress · Rest Assured · Cucumber · JUnit · Postman · Swagger · JMeter · RPA · SQL · Microsoft MySQL · MongoDB (Robo 3T) · Docker · AWS · OKTA · Stripe Payments · HL7 · HIPAA · AMD Authentication · 3CX · IVR Testing · TestLink · JIRA · Bitbucket · Grafana · CI/CD · IntelliJ IDEA · Visual Studio Code</div>
+        <ul>
+          <li>Progressed from QA Engineer to Senior to Associate Tech Lead across four years, leading automation for US healthcare revenue-cycle products.</li>
+          <li>Owned test strategy for a multi-currency, multi-language B2B client billing platform serving one of the largest US healthcare providers.</li>
+          <li>Developed RPA tooling to automate lengthy RCM claim-handling flows across insurance and billing portals.</li>
+          <li>Tested a secure IVR payment channel allowing customers to settle multiple statements by card in a single call.</li>
+          <li>Mentored QA engineers, ran bug triage, and defined quality standards across the SDLC.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="jmeta"><div class="when">Jan 2019 — Dec 2019</div><div class="co">Sysco LABS &amp; Pearson<br>Sri Lanka</div></div>
+      <div class="jbody">
+        <h3>Senior QA Engineer</h3>
+        <div class="stack">Selenium · Java · Appium · Gauge Framework · XCUITest · Rest Assured · Postman · Swagger · Maven · Gradle · Jenkins · HP ALM · JIRA · Bitbucket · SonarQube · SonarLint · SUTAF · Sysco QCenter · Google Analytics testing · IntelliJ IDEA · Visual Studio Code</div>
+        <ul>
+          <li>Automated web, iOS and Android suites for the CAKE restaurant POS platform and its revenue reporting modules.</li>
+          <li>Delivered mobile automation for Pearson Prep Smart Flash Cards, an education product for exam study.</li>
+          <li>Ran accessibility, compatibility and analytics testing; managed test assets in HP ALM.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="jmeta"><div class="when">Mar 2017 — Feb 2019</div><div class="co">Virtusa<br>Sri Lanka</div></div>
+      <div class="jbody">
+        <h3>Associate Test Automation Specialist</h3>
+        <div class="stack">Selenium · Java · UFT · Appium · SeeTest Automation Framework · VTAF Framework · Web services · API automation · DB automation · Mainframes · BrowserStack · Maven · Git · IntelliJ IDEA</div>
+        <ul>
+          <li>Led automation modules for US banking (M&amp;T), sales and distribution (Taylor Atlas) and telecom clients (XL Axiata Indonesia, Charter Spectrum).</li>
+          <li>Drove test design, estimation and script review; ran client demos and knowledge-transfer sessions.</li>
+          <li>Ramped up and mentored new team members joining the automation practice.</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</div></section>
+
+<section class="sec" id="skills"><div class="wrap">
+  <div class="label"><i>03</i> Skills</div>
+  <h2>What I work with</h2>
+  <div class="skillgrid">
+    <div class="skillcard"><h3>Languages</h3><div class="tags">
+      <span class="tag">Java</span><span class="tag">Python</span><span class="tag">C#</span>
+      <span class="tag">JavaScript</span><span class="tag">SQL</span><span class="tag">HTML</span><span class="tag">CSS</span></div></div>
+    <div class="skillcard"><h3>Automation &amp; Testing</h3><div class="tags">
+      <span class="tag">Playwright</span><span class="tag">Selenium</span><span class="tag">Tricentis Tosca</span>
+      <span class="tag">Appium</span><span class="tag">Cypress</span><span class="tag">Rest Assured</span>
+      <span class="tag">Cucumber</span><span class="tag">JMeter</span><span class="tag">JUnit</span>
+      <span class="tag">Postman</span><span class="tag">XCUITest</span><span class="tag">RPA</span></div></div>
+    <div class="skillcard"><h3>AI &amp; Development</h3><div class="tags">
+      <span class="tag">Claude agents</span><span class="tag">Generative AI</span><span class="tag">AI-assisted QA</span>
+      <span class="tag">React Native</span><span class="tag">REST APIs</span><span class="tag">Data Science</span></div></div>
+    <div class="skillcard"><h3>Platforms &amp; Tools</h3><div class="tags">
+      <span class="tag">Azure DevOps</span><span class="tag">AWS</span><span class="tag">Docker</span>
+      <span class="tag">Jenkins</span><span class="tag">CI/CD</span><span class="tag">Datadog</span>
+      <span class="tag">Grafana</span><span class="tag">Git</span><span class="tag">Bitbucket</span>
+      <span class="tag">JIRA</span><span class="tag">TestLink</span><span class="tag">HP ALM</span>
+      <span class="tag">MongoDB</span><span class="tag">MySQL</span><span class="tag">OKTA</span>
+      <span class="tag">SonarQube</span><span class="tag">BrowserStack</span><span class="tag">Maven</span>
+      <span class="tag">IntelliJ IDEA</span><span class="tag">VS Code</span></div></div>
+    <div class="skillcard"><h3>Domains</h3><div class="tags">
+      <span class="tag">Healthcare RCM</span><span class="tag">Invoicing &amp; Billing</span><span class="tag">Banking &amp; Finance</span>
+      <span class="tag">Telecommunication</span><span class="tag">Sales &amp; Distribution</span><span class="tag">Education</span>
+      <span class="tag">Restaurant &amp; Food Supply</span><span class="tag">CRM</span></div></div>
+    <div class="skillcard"><h3>Ways of working</h3><div class="tags">
+      <span class="tag">Agile</span><span class="tag">Scrum</span><span class="tag">Kanban</span>
+      <span class="tag">Team leadership</span><span class="tag">Mentoring</span><span class="tag">PI Planning</span>
+      <span class="tag">Technical training</span><span class="tag">ISO 9000</span><span class="tag">Quality standards</span></div></div>
+  </div>
+</div></section>
+
+<section class="sec" id="education"><div class="wrap">
+  <div class="label"><i>04</i> Education</div>
+  <h2>Study &amp; certifications</h2>
+  <div class="about-grid">
+    <div class="timeline">
+      <div class="job">
+        <div class="jmeta"><div class="when">Feb 2026 — Present</div><div class="co">Melbourne Institute of Technology<br>Melbourne, VIC</div></div>
+        <div class="jbody"><h3>MSc by Research — Data Science</h3></div>
+      </div>
+      <div class="job">
+        <div class="jmeta"><div class="when">2024 — 2026</div><div class="co">Swinburne University of Technology<br>Melbourne, VIC</div></div>
+        <div class="jbody"><h3>Master of Professional Computing</h3></div>
+      </div>
+      <div class="job">
+        <div class="jmeta"><div class="when">2020 — 2022</div><div class="co">University of Moratuwa<br>Sri Lanka</div></div>
+        <div class="jbody"><h3>MSc in Information Technology</h3></div>
+      </div>
+      <div class="job">
+        <div class="jmeta"><div class="when">2014 — 2018</div><div class="co">SLIIT<br>Sri Lanka</div></div>
+        <div class="jbody"><h3>BSc (Hons) in Information Technology</h3>
+        <div class="stack">Specialised in Software Engineering</div></div>
+      </div>
+    </div>
+    <div class="skillcard">
+      <h3>Certifications</h3>
+      <div class="tags">
+        <span class="tag">ISTQB FL-MAT Specialist — 2023</span>
+        <span class="tag">ISTQB Foundation Level — 2019</span>
+        <span class="tag">Regional Scrum Gathering — 2022</span>
+        <span class="tag">Uplifting Service Champion</span>
+      </div>
+      <h3 style="margin-top:26px">Languages</h3>
+      <div class="tags">
+        <span class="tag">English — Professional</span>
+        <span class="tag">Sinhalese — Native</span>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="projects"><div class="wrap">
+  <div class="label"><i>05</i> Projects</div>
+  <h2>Selected work</h2>
+  <div class="projects">
+    <div class="proj"><div class="pn">01</div><h3>MockMaster AI</h3>
+      <p>Cross-platform mobile app for CELPIP, OET, GRE, GMAT, ACT and SAT prep. Interactive mock tests with AI-powered performance analytics and personalised feedback. I built UI components, navigation and the scorecard and reporting modules.</p>
+      <div class="tags"><span class="tag">React Native</span><span class="tag">REST APIs</span><span class="tag">AI analytics</span></div></div>
+
+    <div class="proj"><div class="pn">02</div><h3>Healthcare Client Billing Platform</h3>
+      <p>B2B billing for one of the largest US healthcare providers — multi-currency, multi-language, electronic invoicing, online card payments through Stripe, invoice aging and built-in dispute resolution. HL7 patient data flowed in through a shared data model, driving invoice billing and statement generation. Delivered under HIPAA handling rules. I owned test strategy and automation.</p>
+      <div class="tags"><span class="tag">Selenium</span><span class="tag">Java</span><span class="tag">Stripe Payments</span><span class="tag">HL7</span><span class="tag">HIPAA</span></div></div>
+
+    <div class="proj"><div class="pn">03</div><h3>RPA for Revenue Cycle Management</h3>
+      <p>Robotic process automation replacing a lengthy manual claim-handling process across insurance and billing portals, handled under HIPAA rules. Developed the RPA flows end to end as the RPA developer.</p>
+      <div class="tags"><span class="tag">RPA</span><span class="tag">Java</span><span class="tag">Automation</span><span class="tag">HIPAA</span></div></div>
+
+    <div class="proj"><div class="pn">04</div><h3>IVR Payment System</h3>
+      <p>Secure interactive voice channel letting patients pay multiple healthcare statements by card in a single call, then hand off to a care agent — Stripe Payments end to end, built to keep card and patient data HIPAA compliant.</p>
+      <div class="tags"><span class="tag">IVR Testing</span><span class="tag">Stripe Payments</span><span class="tag">3CX</span><span class="tag">HIPAA</span></div></div>
+
+    <div class="proj"><div class="pn">05</div><h3>OCR for Billing Data Entry</h3>
+      <p>OCR system that reads handwritten claim forms from scanned PDFs and turns them into structured billing data — removing a major manual bottleneck for billing collectors handling protected health information.</p>
+      <div class="tags"><span class="tag">OCR</span><span class="tag">Automation</span><span class="tag">MongoDB</span><span class="tag">HIPAA</span></div></div>
+
+    <div class="proj"><div class="pn">06</div><h3>SSO Authentication Service</h3>
+      <p>In-house authentication framework bringing single sign-on across a healthcare product suite while supporting the existing authentication mechanisms, integrated with OKTA identity and access management under HIPAA access controls.</p>
+      <div class="tags"><span class="tag">OKTA</span><span class="tag">SSO</span><span class="tag">Security</span><span class="tag">HIPAA</span></div></div>
+  </div>
+</div></section>
+
+<section class="sec" id="writing"><div class="wrap">
+  <div class="label"><i>06</i> Writing</div>
+  <h2>Research &amp; publications</h2>
+  <div class="posts">
+    <a class="post" href="https://ieeexplore.ieee.org/document/8940477" target="_blank" rel="noopener">
+      <div class="date">IEEE</div>
+      <div class="ptext"><h3>Intelligent Trainer for Athletes using Machine Learning</h3>
+      <p>Peer-reviewed paper published in IEEE Xplore.</p></div><span class="arw">→</span></a>
+    <a class="post" href="#">
+      <div class="date">2026 —</div>
+      <div class="ptext"><h3>MSc by Research — Data Science</h3>
+      <p>Ongoing research at Melbourne Institute of Technology. I'll link the work here as it publishes.</p></div><span class="arw">→</span></a>
+  </div>
+</div></section>
+
+<section class="sec" id="contact"><div class="wrap">
+  <div class="label"><i>07</i> Contact</div>
+  <h2>Let's talk</h2>
+  <div class="contact-grid">
+    <div class="prose">
+      <p>Send me a message and it lands straight in my inbox — I'll get a notification on my phone within seconds.</p>
+      <p>Happy to talk about AI engineering and automation roles, contract work, or anything interesting in quality and tooling.</p>
+      <div class="direct">
+        <a href="https://www.linkedin.com/in/sevmim" target="_blank" rel="noopener">LinkedIn <span>→</span></a>
+        <a href="https://github.com/sewmi-mahagedara" target="_blank" rel="noopener">GitHub <span>→</span></a>
+      </div>
+    </div>
+    <form id="contactForm">
+      <input type="hidden" name="access_key" value="REPLACE_WITH_WEB3FORMS_KEY">
+      <input type="hidden" name="subject" value="New message from your portfolio site">
+      <input type="hidden" name="from_name" value="Portfolio Contact Form">
+      <input type="checkbox" name="botcheck" style="display:none">
+      <div class="frow">
+        <div><label for="cf-name">Name</label><input id="cf-name" type="text" name="name" placeholder="Your name" required></div>
+        <div><label for="cf-email">Email</label><input id="cf-email" type="email" name="email" placeholder="you@company.com" required></div>
+      </div>
+      <div><label for="cf-msg">Message</label><textarea id="cf-msg" name="message" placeholder="What's on your mind?" required></textarea></div>
+      <button type="submit" id="cf-btn">Send message</button>
+      <div class="formmsg" id="cf-msgbox"></div>
+      <p class="note">Protected against spam bots. I usually reply within a day.</p>
+    </form>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>© 2026 Sewmi Mahagedara</span>
+  <span>Melbourne, Australia</span>
+</div></footer>
+
+<script>
+// Contact form: sends the message to email (Web3Forms) and fires a phone push (ntfy).
+const NTFY_TOPIC = "sewmi-portfolio-2387366bcbc73fdc";
+
+const form = document.getElementById('contactForm');
+const btn  = document.getElementById('cf-btn');
+const box  = document.getElementById('cf-msgbox');
+
+form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  btn.disabled = true;
+  btn.textContent = 'Sending…';
+  box.className = 'formmsg';
+
+  const data = Object.fromEntries(new FormData(form));
+
+  // Fire the phone push alongside the email. If push fails, the email still goes.
+  const push = fetch('https://ntfy.sh/' + NTFY_TOPIC, {
+    method: 'POST',
+    body: 'From ' + data.name + ' (' + data.email + ')\n\n' + data.message,
+    headers: { 'Title': 'New portfolio message', 'Tags': 'envelope', 'Priority': 'high' }
+  }).catch(() => {});
+
+  try {
+    const res = await fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify(data)
+    });
+    const json = await res.json();
+    if (json.success) {
+      box.className = 'formmsg ok';
+      box.textContent = 'Thanks — your message is on its way. I\'ll be in touch shortly.';
+      form.reset();
+    } else {
+      throw new Error(json.message || 'Send failed');
+    }
+  } catch (err) {
+    box.className = 'formmsg err';
+    box.textContent = 'Something went wrong. Please email me directly instead.';
+  } finally {
+    await push;
+    btn.disabled = false;
+    btn.textContent = 'Send message';
+  }
+});
+</script>
+</body>
+</html>
